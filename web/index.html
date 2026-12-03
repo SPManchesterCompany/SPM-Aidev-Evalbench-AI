@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvalBench — Model &amp; Prompt Evaluation Harness</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#/dashboard">EvalBench<span class="logo-dot">_</span></a>
+  <nav id="mainnav">
+    <a href="#/dashboard">Dashboard</a><a href="#/sets">Eval Sets</a><a href="#/configs">Configurations</a>
+    <a href="#/runs">Runs</a><a href="#/compare">Compare</a><a href="#/comparisons">Comparisons</a>
+    <a href="#/reports">Reports</a><a href="#/help">Settings &amp; Help</a>
+  </nav>
+  <div class="top-actions"><span id="who"></span><a href="#" id="signout">Sign out</a></div>
+</header>
+<div class="announce">EvalBench — measure the change before you ship it · accuracy · per-label precision/recall/F1 · confusion matrix · regression verdicts</div>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <div><strong>EvalBench</strong> — model &amp; prompt evaluation harness for AI teams</div>
+  <div class="muted">Built by SPManchester · <a href="https://spmanchester.com/">spmanchester.com</a></div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>

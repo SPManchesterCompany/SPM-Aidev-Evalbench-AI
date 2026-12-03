@@ -1,0 +1,42 @@
+{
+  "name": "spm-aidev-evalbench",
+  "version": "1.0.0",
+  "description": "EvalBench — Enterprise-grade, zero-dependency AI model & prompt evaluation harness with per-label P/R/F1, confusion matrices, and run-vs-run regression verdicts. Built by SPManchester Private Limited.",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/seed.js",
+    "test": "node tests/run-tests.js",
+    "check": "node --check backend/src/server.js && node --check backend/src/app.js && node --check backend/src/db.js && node --check backend/src/seed.js && node --check backend/src/seed-data.js && node --check backend/src/ai/engine.js && node --check backend/src/middleware/auth.js && node --check backend/src/middleware/errors.js && node --check backend/src/middleware/validate.js && node --check backend/src/routes/auth.js && node --check backend/src/routes/evals.js && node --check backend/src/routes/misc.js && node --check backend/src/utils/respond.js && node --check backend/src/utils/tokens.js && node --check web/app.js && node --check tests/run-tests.js"
+  },
+  "keywords": [
+    "ai-evaluation",
+    "llmops",
+    "prompt-engineering",
+    "model-testing",
+    "regression-testing",
+    "confusion-matrix",
+    "nodejs",
+    "sqlite",
+    "zero-dependency",
+    "spmanchester"
+  ],
+  "author": {
+    "name": "Sayed Mudassar Akbar — SPManchester Private Limited",
+    "email": "info@spmanchester.com",
+    "url": "https://www.spmanchester.com"
+  },
+  "license": "MIT",
+  "homepage": "https://www.spmanchester.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serviceprovidermanchester/spm-aidev-evalbench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/serviceprovidermanchester/spm-aidev-evalbench/issues",
+    "email": "info@spmanchester.com"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

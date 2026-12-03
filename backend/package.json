@@ -1,0 +1,17 @@
+{
+  "name": "spm-aidev-evalbench-backend",
+  "version": "1.0.0",
+  "description": "EvalBench backend, built by SPManchester Private Limited. Node.js built-in modules only (node:http, node:sqlite, node:crypto); zero runtime dependencies. Also serves the web console.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/db.js && node --check src/seed.js && node --check src/seed-data.js && node --check src/ai/engine.js"
+  },
+  "author": "Sayed Mudassar Akbar — SPManchester Private Limited <info@spmanchester.com> (https://www.spmanchester.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

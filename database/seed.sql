@@ -1,0 +1,10 @@
+-- EvalBench — seed summary (the executable seed lives in backend/src/seed.js
+-- and backend/src/seed-data.js, run idempotently on first server start).
+-- Showcase team: SignalWorks AI, Ancoats, Manchester (fictional).
+-- Owner: owner@signalworksai.co.uk · Staff: team@signalworksai.co.uk
+-- Sets: Ticket Intent (20 cases, labels billing/technical/account) and
+-- Review Sentiment (12 cases, labels positive/negative/neutral).
+-- Configs: Prompt v1 / Prompt v2 (ticket intent), Sentiment baseline v1,
+-- Keyword classifier — local. Seeded runs use the fixed per-case prediction
+-- maps in seed-data.js so all metrics reconcile by hand (Ticket Intent
+-- Prompt v1: accuracy 17/20 = 0.85, macro-F1 232/273 = 0.8498).

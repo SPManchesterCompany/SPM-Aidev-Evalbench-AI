@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# SQLite databases & WAL files
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+backend/data/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python cache (screenshot generator)
+__pycache__/
+*.py[cod]
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

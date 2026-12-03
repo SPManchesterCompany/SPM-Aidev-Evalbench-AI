@@ -1,0 +1,10 @@
+.git
+.github
+.env
+node_modules
+backend/data
+screenshots
+preview
+docs
+*.sqlite*
+.DS_Store
